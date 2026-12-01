@@ -13,6 +13,7 @@ const montserrat = Montserrat({ subsets: ["latin"], weight: ["600", "700", "800"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
+  verification: { google: "MqzHiCZCXJKHkb19QnG2JY9Pdd7Qg6e6cuakKehYG8A" },
   title: {
     default: "CPR, First Aid & BLS Classes in Los Angeles County | DRZ Emergency Response Training",
     template: "%s | DRZ Emergency Response Training",
