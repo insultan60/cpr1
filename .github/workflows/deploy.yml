@@ -37,6 +37,7 @@ jobs:
         env:
           # "/cpr" on username.github.io/cpr, empty once a custom domain is set.
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          STATIC_EXPORT: "1"
           # Canonical URLs and the sitemap. Set the SITE_URL repo variable
           # once the real domain is live; until then the Pages URL is used.
           NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}

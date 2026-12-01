@@ -4,17 +4,14 @@ import { SITE } from "@/lib/site";
    Every form on the site (seat requests, group quotes, general contact) sends
    through here.
 
-   The site is a static export on GitHub Pages, which cannot run server code,
-   so the browser posts straight to Web3Forms (web3forms.com), which emails the
-   enquiry to the inbox the access key was created for.
+   The browser posts to /api/enquiry (app/api/enquiry/route.ts), which emails
+   the enquiry through Resend. The Resend key never reaches the browser.
 
    Rule: the visitor is only told it worked if Web3Forms accepted it. If the
-   key is missing or the send fails, they get the phone number and email
+   send fails, they get the phone number and email
    instead of a false "thank you".
 
-   SETUP (see .env.example and README):
-     NEXT_PUBLIC_WEB3FORMS_KEY  Access key from web3forms.com. It is public by
-                                design, it only allows sending to its inbox.
+   SETUP: RESEND_API_KEY, ENQUIRY_TO and ENQUIRY_FROM on the server (Vercel env).
    ========================================================================== */
 
 export type EnquiryState = { ok: boolean; message: string } | null;
@@ -66,33 +63,26 @@ export async function sendEnquiry(_prev: EnquiryState, formData: FormData): Prom
   if (!EMAIL_RE.test(email)) return { ok: false, message: "Please enter a valid email address." };
   if (kind !== "contact" && !phone) return { ok: false, message: "Please enter a phone number so we can confirm." };
 
-  const key = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
-  if (!key) {
-    console.error("[enquiry] NEXT_PUBLIC_WEB3FORMS_KEY is not set, so the form cannot send.");
-    return { ok: false, message: FALLBACK };
-  }
-
   const details = Object.fromEntries(
-    FIELDS.map(([field, label]) => [label, clean(formData.get(field), field === "message" ? 4000 : 300)]).filter(([, v]) => v),
+    [["Enquiry type", KINDS[kind]] as [string, string]].concat(
+      FIELDS.map(([field, label]) => [label, clean(formData.get(field), field === "message" ? 4000 : 300)] as [string, string]),
+    ).filter(([, v]) => v),
   );
   const company = clean(formData.get("company"), 80);
 
   try {
-    const res = await fetch("https://api.web3forms.com/submit", {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/api/enquiry`, {
       method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        access_key: key,
         subject: `${KINDS[kind]}: ${name}${company ? ` (${company})` : ""}`,
-        from_name: `${SITE.name} website`,
-        replyto: email,
-        "Enquiry type": KINDS[kind],
-        ...details,
+        replyTo: email,
+        details,
       }),
     });
-    const data = (await res.json().catch(() => null)) as { success?: boolean; message?: string } | null;
-    if (!res.ok || !data?.success) {
-      console.error(`[enquiry] Web3Forms returned ${res.status}: ${data?.message ?? "no message"}`);
+    const data = (await res.json().catch(() => null)) as { ok?: boolean } | null;
+    if (!res.ok || !data?.ok) {
+      console.error(`[enquiry] send returned ${res.status}`);
       return { ok: false, message: FALLBACK };
     }
   } catch (err) {

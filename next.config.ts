@@ -7,8 +7,10 @@ import type { NextConfig } from "next";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
-  // Static HTML in out/, which is all GitHub Pages can host.
-  output: "export",
+  /* Vercel (the live site) runs as a normal Next app so /api/enquiry can send
+     email. The GitHub Pages workflow sets STATIC_EXPORT=1 for its static copy,
+     where the forms fall back to phone and email. */
+  output: process.env.STATIC_EXPORT === "1" ? "export" : undefined,
   basePath,
   images: {
     // Pages has no image optimizer. The loader just adds the base path.
