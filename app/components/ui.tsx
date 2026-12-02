@@ -158,12 +158,18 @@ export function PageHero({
   title,
   intro,
   image,
+  imageAlt = "",
+  subtitle,
   children,
 }: {
   eyebrow: string;
   title: ReactNode;
   intro: ReactNode;
   image?: string;
+  /** Empty (decorative) unless the page gives a description. */
+  imageAlt?: string;
+  /** Small line under the H1. */
+  subtitle?: ReactNode;
   children?: ReactNode;
 }) {
   return (
@@ -171,7 +177,7 @@ export function PageHero({
       <div className="relative isolate overflow-hidden rounded-3xl bg-navy-900">
         {image && (
           <>
-            <Image src={image} alt="" fill sizes="100vw" fetchPriority="high" loading="eager" className="animate-slow-zoom -z-20 object-cover" />
+            <Image src={image} alt={imageAlt} fill sizes="100vw" fetchPriority="high" loading="eager" className="animate-slow-zoom -z-20 object-cover" />
             <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-950 via-navy-950/85 to-navy-950/40" />
           </>
         )}
@@ -183,6 +189,11 @@ export function PageHero({
             <h1 className="animate-rise mt-5 text-4xl font-extrabold leading-[1.1] text-white sm:text-5xl" style={{ "--d": "90ms" } as CSSProperties}>
               {title}
             </h1>
+            {subtitle && (
+              <p className="animate-rise mt-3 font-heading text-base font-bold uppercase tracking-wider text-brand-red brightness-125" style={{ "--d": "130ms" } as CSSProperties}>
+                {subtitle}
+              </p>
+            )}
             <p className="animate-rise mt-5 text-lg leading-relaxed text-white/80" style={{ "--d": "180ms" } as CSSProperties}>
               {intro}
             </p>

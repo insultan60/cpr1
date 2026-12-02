@@ -3,7 +3,7 @@ export type Faq = { q: string; a: string; topic: FaqTopic };
 
 export const FAQ_TOPICS: FaqTopic[] = ["Courses & Certification", "Booking & Payment", "Group & Onsite Training"];
 
-/** Shown on /faq (all) and the home page (first five). Plain text, so the
+/** Shown on /faq (all) and the home page (the first eight). Plain text, so the
  *  FAQPage structured data matches what is on the page. */
 export const FAQS: Faq[] = [
   {
@@ -13,13 +13,28 @@ export const FAQS: Faq[] = [
   },
   {
     topic: "Courses & Certification",
-    q: "How long is my certification valid?",
+    q: "How long is my CPR certification valid?",
     a: "AHA BLS, Heartsaver and Pediatric First Aid CPR AED cards are valid for two years. We recommend booking your renewal a month or two before your card expires.",
   },
   {
     topic: "Courses & Certification",
-    q: "Which course do I need?",
-    a: "If you work in healthcare or are a healthcare student, you usually need BLS. Most other workplaces ask for Heartsaver CPR, First Aid and AED. Childcare providers usually take Pediatric First Aid, CPR and AED. If your employer or school gave you a requirement, send it to us and we will confirm the right course.",
+    q: "Which CPR class do I need?",
+    a: "Healthcare workers and healthcare students usually need BLS. Most other workplaces ask for Heartsaver CPR, First Aid and AED. Childcare providers usually take Pediatric First Aid, CPR and AED. If your employer or school gave you a requirement, send it to us and we will confirm the right course.",
+  },
+  {
+    topic: "Courses & Certification",
+    q: "How long is a CPR class?",
+    a: "Heartsaver takes about 4 to 6 hours, BLS about 3 to 4 hours, and Pediatric about 5 to 7 hours. Blended learning shortens the time you spend in the classroom.",
+  },
+  {
+    topic: "Booking & Payment",
+    q: "How much does a CPR class cost?",
+    a: "Pricing is per person and depends on the course. Call (626) 786-3632 for the current price. Groups get discounts, and businesses can be invoiced.",
+  },
+  {
+    topic: "Courses & Certification",
+    q: "What is the difference between CPR and BLS?",
+    a: "BLS is the AHA course for healthcare providers and covers team-based CPR and bag-mask ventilation. CPR and AED classes for the public, such as Heartsaver, cover the basics for workplaces and everyday emergencies.",
   },
   {
     topic: "Courses & Certification",

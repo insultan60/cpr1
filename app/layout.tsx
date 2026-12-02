@@ -15,11 +15,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   verification: { google: "MqzHiCZCXJKHkb19QnG2JY9Pdd7Qg6e6cuakKehYG8A" },
   title: {
-    default: "CPR, First Aid & BLS Classes in Los Angeles County | DRZ Emergency Response Training",
+    default: "CPR Classes in Los Angeles | AHA CPR, BLS & First Aid | DRZ",
     template: "%s | DRZ Emergency Response Training",
   },
   description:
-    "American Heart Association CPR, First Aid, AED and BLS classes in Los Angeles County. Small classes, blended options and onsite group training for workplaces.",
+    "AHA CPR classes in Los Angeles County: CPR certification, BLS and first aid. Small hands-on classes, blended options and onsite team training. Book today.",
   openGraph: {
     type: "website",
     siteName: SITE.name,

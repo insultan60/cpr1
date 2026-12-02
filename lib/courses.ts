@@ -42,11 +42,11 @@ export const COURSES: Course[] = [
     popular: true,
     formats: ["Classroom", "Blended", "Onsite"],
     summary:
-      "Our most popular course. Learn to recognize an emergency, give CPR and use an AED on adults, children and infants, and handle the first aid problems that happen at work and at home.",
+      "Our most popular course. First aid and CPR training for adults, children and infants, plus AED use, choking relief and the first aid problems that come up at work and at home.",
     whoFor: [
       "Employees who need a CPR and first aid card for work",
-      "Teachers, coaches and youth leaders",
-      "Fitness instructors and personal trainers",
+      "Teachers, coaches and youth leaders who need CPR certification",
+      "Fitness instructors and personal trainers who need CPR and AED certification",
       "Anyone who wants to be ready for an emergency",
     ],
     learn: [
@@ -73,7 +73,7 @@ export const COURSES: Course[] = [
     price: null,
     formats: ["Classroom", "Blended", "Onsite"],
     summary:
-      "The AHA course for healthcare providers. Practice high-quality CPR, AED use and bag-mask ventilation as a single rescuer and as part of a team.",
+      "The AHA BLS certification course for healthcare providers. Practice high-quality CPR, AED use and bag-mask ventilation, alone and as part of a team.",
     whoFor: [
       "Nurses, CNAs and medical assistants",
       "Dental and clinic staff",
@@ -104,12 +104,12 @@ export const COURSES: Course[] = [
     price: null,
     formats: ["Classroom", "Blended", "Onsite"],
     summary:
-      "First aid, CPR and AED focused on infants and children. Built for people who care for kids every day and want to know exactly what to do.",
+      "First aid, infant CPR and child CPR with AED training. Built for people who care for kids every day and want to know exactly what to do.",
     whoFor: [
-      "Childcare providers and daycare staff",
+      "Childcare providers and daycare staff who need CPR classes for daycare work",
       "Preschool and elementary teachers",
-      "Nannies and babysitters",
-      "Parents, grandparents and caregivers",
+      "Nannies and babysitters who want babysitting CPR training",
+      "Parents, grandparents and caregivers, including new parents",
     ],
     learn: [
       "CPR and AED for infants and children",

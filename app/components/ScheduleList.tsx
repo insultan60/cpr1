@@ -28,7 +28,7 @@ export default function ScheduleList({ limit }: { limit?: number }) {
     return (
       <div className="rounded-2xl border border-dashed border-navy-100 bg-navy-50 p-8 text-center">
         <CalendarIcon className="mx-auto size-10 text-navy-700" />
-        <p className="mt-4 font-heading text-lg font-bold">New class dates are being scheduled</p>
+        <p className="mt-4 font-heading text-lg font-bold">How booking works</p>
         <p className="mx-auto mt-2 max-w-md text-[15px] leading-relaxed text-slate-600">
           Tell us which course you need and the dates that suit you. We&rsquo;ll fit you into the next class or set one up for
           your group.

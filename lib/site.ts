@@ -10,8 +10,9 @@ export const SITE = {
   legalName: "Emergency Response Training DRZ",
   shortName: "DRZ Training",
   tagline: "Be Ready. Act Fast. Save Lives.",
-  /** Set NEXT_PUBLIC_SITE_URL in the host once the domain is bought. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.drztraining.com",
+  /** The live domain. NEXT_PUBLIC_SITE_URL overrides it; canonicals, the
+   *  sitemap and social images all read from here. */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.drzcpr.com",
   phone: "(626) 786-3632",
   phoneHref: "tel:+16267863632",
   email: "drztraining026@gmail.com",
