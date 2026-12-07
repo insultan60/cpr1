@@ -1,3 +1,4 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FAQS, FAQ_TOPICS } from "@/lib/faqs";
@@ -22,6 +23,7 @@ const STARTS = GROUPS.map((_, i) => 1 + GROUPS.slice(0, i).reduce((sum, g) => su
 export default function FaqPage() {
   return (
     <>
+      <JsonLd data={SCHEMA.faq} />
       <JsonLd data={faqSchema(FAQS)} />
       <PageHero
         eyebrow="FAQ"

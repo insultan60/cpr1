@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "EducationalOrganization",
+        "LocalBusiness"
+      ],
+      "@id": "https://www.drzcpr.com/#organization",
+      "name": "DRZ Emergency Response Training",
+      "alternateName": "DRZ CPR",
+      "url": "https://www.drzcpr.com/",
+      "image": "https://www.drzcpr.com/images/hero.webp",
+      "description": "American Heart Association CPR, First Aid, AED and BLS training for individuals and teams across Los Angeles County and neighboring counties.",
+      "slogan": "Be Ready. Act Fast. Save Lives.",
+      "telephone": "+1-626-786-3632",
+      "email": "drztraining026@gmail.com",
+      "priceRange": "$$",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Los Angeles County, CA"
+        },
+        {
+          "@type": "City",
+          "name": "Los Angeles"
+        },
+        {
+          "@type": "City",
+          "name": "Pasadena"
+        },
+        {
+          "@type": "City",
+          "name": "Glendale"
+        },
+        {
+          "@type": "City",
+          "name": "Burbank"
+        },
+        {
+          "@type": "City",
+          "name": "Arcadia"
+        },
+        {
+          "@type": "City",
+          "name": "Alhambra"
+        },
+        {
+          "@type": "City",
+          "name": "El Monte"
+        },
+        {
+          "@type": "City",
+          "name": "West Covina"
+        },
+        {
+          "@type": "City",
+          "name": "Pomona"
+        },
+        {
+          "@type": "City",
+          "name": "Long Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Torrance"
+        },
+        {
+          "@type": "City",
+          "name": "Santa Clarita"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Orange County, CA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Ventura County, CA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "San Bernardino County, CA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Riverside County, CA"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+1-626-786-3632",
+        "email": "drztraining026@gmail.com",
+        "areaServed": "US-CA",
+        "availableLanguage": "English"
+      },
+      "paymentAccepted": "Credit Card, Zelle, Check, Invoice",
+      "knowsAbout": [
+        "CPR",
+        "First Aid",
+        "AED",
+        "Basic Life Support",
+        "Pediatric First Aid",
+        "Workplace safety training"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AHA CPR, First Aid & BLS Courses",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.drzcpr.com/courses/heartsaver-cpr-first-aid-aed#course"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.drzcpr.com/courses/bls#course"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.drzcpr.com/courses/pediatric-first-aid-cpr-aed#course"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.drzcpr.com/group-training#service"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.drzcpr.com/#website",
+      "url": "https://www.drzcpr.com/",
+      "name": "DRZ Emergency Response Training",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://www.drzcpr.com/#organization"
+      }
+    }
+  ]
+}

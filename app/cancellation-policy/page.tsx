@@ -1,7 +1,8 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
-import { Container, PageHero } from "../components/ui";
+import { Container, PageHero, JsonLd } from "../components/ui";
 
 export const metadata: Metadata = {
   title: "Cancellation & Rescheduling Policy",
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 export default function CancellationPolicyPage() {
   return (
     <>
+      <JsonLd data={SCHEMA.cancellationPolicy} />
       <PageHero
         eyebrow="Policies"
         title="Cancellation & rescheduling policy"

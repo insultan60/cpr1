@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.drzcpr.com/cancellation-policy#webpage",
+      "url": "https://www.drzcpr.com/cancellation-policy",
+      "name": "Cancellation & Rescheduling Policy | DRZ Emergency Response Training",
+      "isPartOf": {
+        "@id": "https://www.drzcpr.com/#website"
+      },
+      "about": {
+        "@id": "https://www.drzcpr.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.drzcpr.com/cancellation-policy#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.drzcpr.com/cancellation-policy#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.drzcpr.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cancellation & Rescheduling Policy",
+          "item": "https://www.drzcpr.com/cancellation-policy"
+        }
+      ]
+    }
+  ]
+}

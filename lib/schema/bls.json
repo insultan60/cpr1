@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.drzcpr.com/courses/bls#webpage",
+      "url": "https://www.drzcpr.com/courses/bls",
+      "name": "BLS Certification Class in Los Angeles County | AHA BLS Provider",
+      "description": "AHA BLS Provider certification for nurses, medical staff and students in Los Angeles County. Classroom or blended skills sessions, and onsite training for clinics.",
+      "isPartOf": {
+        "@id": "https://www.drzcpr.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.drzcpr.com/courses/bls#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.drzcpr.com/images/bls.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      "mainEntity": {
+        "@id": "https://www.drzcpr.com/courses/bls#course"
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://www.drzcpr.com/courses/bls#course",
+      "name": "BLS Provider (Basic Life Support)",
+      "description": "The AHA course for healthcare providers. Practice high-quality CPR, AED use and bag-mask ventilation as a single rescuer and as part of a team. Covers CPR for adults, children and infants, two-rescuer team resuscitation, choking relief for all ages and opioid-associated emergencies.",
+      "url": "https://www.drzcpr.com/courses/bls",
+      "image": "https://www.drzcpr.com/images/bls.webp",
+      "provider": {
+        "@id": "https://www.drzcpr.com/#organization"
+      },
+      "inLanguage": "en",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Nurses, CNAs, medical assistants, dental and clinic staff, EMTs, firefighters, first responders, nursing and healthcare students"
+      },
+      "teaches": [
+        "High-quality CPR for adults, children and infants",
+        "AED use in a healthcare setting",
+        "Bag-mask ventilation",
+        "Two-rescuer and team-based resuscitation",
+        "Choking relief for all ages",
+        "Opioid-associated emergencies"
+      ],
+      "educationalCredentialAwarded": "AHA BLS Provider course completion card, valid 2 years",
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "name": "BLS Provider, Classroom",
+          "courseMode": "Onsite",
+          "courseWorkload": "About 3 to 4 hours"
+        },
+        {
+          "@type": "CourseInstance",
+          "name": "BLS Provider, Blended (online portion plus hands-on skills session)",
+          "courseMode": [
+            "Blended",
+            "Onsite"
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.drzcpr.com/courses/bls#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.drzcpr.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Courses",
+          "item": "https://www.drzcpr.com/courses"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "BLS Provider",
+          "item": "https://www.drzcpr.com/courses/bls"
+        }
+      ]
+    }
+  ]
+}

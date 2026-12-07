@@ -1,3 +1,4 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,7 +8,7 @@ import { REELS } from "@/lib/reels";
 import type { CSSProperties } from "react";
 import { SITE } from "@/lib/site";
 import { AwardIcon, HeartPulseIcon, UsersIcon } from "../components/Icons";
-import { ButtonLink, Container, CtaBand, PageHero, Reveal, SectionHead } from "../components/ui";
+import { ButtonLink, Container, CtaBand, PageHero, Reveal, SectionHead, JsonLd } from "../components/ui";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={SCHEMA.about} />
       <PageHero
         eyebrow="About DRZ"
         title="Be ready. Act fast. Save lives."

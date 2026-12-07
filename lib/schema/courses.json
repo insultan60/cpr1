@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.drzcpr.com/courses#webpage",
+      "url": "https://www.drzcpr.com/courses",
+      "name": "CPR, First Aid & BLS Courses | DRZ Emergency Response Training",
+      "isPartOf": {
+        "@id": "https://www.drzcpr.com/#website"
+      },
+      "about": {
+        "@id": "https://www.drzcpr.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.drzcpr.com/courses#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.drzcpr.com/courses#list"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.drzcpr.com/courses#list",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Heartsaver CPR, First Aid & AED",
+          "url": "https://www.drzcpr.com/courses/heartsaver-cpr-first-aid-aed"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "BLS Provider (Basic Life Support)",
+          "url": "https://www.drzcpr.com/courses/bls"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pediatric First Aid, CPR & AED",
+          "url": "https://www.drzcpr.com/courses/pediatric-first-aid-cpr-aed"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.drzcpr.com/courses#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.drzcpr.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Courses",
+          "item": "https://www.drzcpr.com/courses"
+        }
+      ]
+    }
+  ]
+}

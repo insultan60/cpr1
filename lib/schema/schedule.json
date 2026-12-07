@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.drzcpr.com/schedule#webpage",
+      "url": "https://www.drzcpr.com/schedule",
+      "name": "CPR & First Aid Class Schedule | DRZ Emergency Response Training",
+      "description": "Upcoming AHA CPR, First Aid, AED and BLS classes in Los Angeles County. Reserve a seat or request a date that works for you.",
+      "isPartOf": {
+        "@id": "https://www.drzcpr.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.drzcpr.com/schedule#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.drzcpr.com/schedule#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.drzcpr.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Class Schedule",
+          "item": "https://www.drzcpr.com/schedule"
+        }
+      ]
+    }
+  ]
+}

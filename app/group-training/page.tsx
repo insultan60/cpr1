@@ -1,3 +1,4 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -53,6 +54,7 @@ const GROUP_FAQS: Faq[] = [
 export default function GroupTrainingPage() {
   return (
     <>
+      <JsonLd data={SCHEMA.groupTraining} />
       <JsonLd data={faqSchema(GROUP_FAQS)} />
       <PageHero
         eyebrow="Business & Group Training"

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.drzcpr.com/#webpage",
+      "url": "https://www.drzcpr.com/",
+      "name": "CPR Classes in Los Angeles | AHA CPR, BLS & First Aid | DRZ",
+      "description": "AHA CPR classes in Los Angeles County: CPR certification, BLS and first aid. Small hands-on classes, blended options and onsite team training. Book today.",
+      "isPartOf": {
+        "@id": "https://www.drzcpr.com/#website"
+      },
+      "about": {
+        "@id": "https://www.drzcpr.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.drzcpr.com/images/hero.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}

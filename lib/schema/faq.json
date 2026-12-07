@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.drzcpr.com/faq#webpage",
+      "url": "https://www.drzcpr.com/faq",
+      "isPartOf": {
+        "@id": "https://www.drzcpr.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.drzcpr.com/faq#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.drzcpr.com/faq#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.drzcpr.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FAQ",
+          "item": "https://www.drzcpr.com/faq"
+        }
+      ]
+    }
+  ]
+}

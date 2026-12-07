@@ -1,9 +1,10 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import EnquiryForm from "../components/EnquiryForm";
 import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon } from "../components/Icons";
-import { Container, PageHero } from "../components/ui";
+import { Container, PageHero, JsonLd } from "../components/ui";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -21,6 +22,7 @@ export default function ContactPage() {
 
   return (
     <>
+      <JsonLd data={SCHEMA.contact} />
       <PageHero
         eyebrow="Contact"
         title="Let's get you certified"

@@ -1,9 +1,10 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import EnquiryForm from "../components/EnquiryForm";
 import ScheduleList from "../components/ScheduleList";
-import { Container, CtaBand, PageHero, SectionHead } from "../components/ui";
+import { Container, CtaBand, PageHero, SectionHead, JsonLd } from "../components/ui";
 
 export const metadata: Metadata = {
   title: "CPR & First Aid Class Schedule",
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 export default function SchedulePage() {
   return (
     <>
+      <JsonLd data={SCHEMA.schedule} />
       <PageHero
         eyebrow="Class Schedule"
         title="Upcoming classes"

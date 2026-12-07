@@ -1,3 +1,4 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -79,6 +80,7 @@ const INDUSTRIES = [
 export default function Home() {
   return (
     <>
+      <JsonLd data={SCHEMA.home} />
       <JsonLd data={faqSchema(HOME_FAQS)} />
       {/* Hero */}
       {/* Full-bleed so the video also sits behind the fixed, see-through

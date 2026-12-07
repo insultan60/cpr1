@@ -1,3 +1,4 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata, Viewport } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import Footer from "./components/Footer";
@@ -5,7 +6,6 @@ import Header from "./components/Header";
 import Reveal from "./components/Reveal";
 import { JsonLd } from "./components/ui";
 import { SITE } from "@/lib/site";
-import { COURSES } from "@/lib/courses";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -33,28 +33,6 @@ export const viewport: Viewport = {
   themeColor: "#0b1b36",
 };
 
-/** The business, for Google. No street address yet (the questionnaire says
- *  "to be determined"), so it is described as a service-area business. */
-const business = {
-  "@context": "https://schema.org",
-  "@type": ["EducationalOrganization", "LocalBusiness"],
-  name: SITE.name,
-  legalName: SITE.legalName,
-  slogan: SITE.tagline,
-  url: SITE.url,
-  telephone: "+1-626-786-3632",
-  email: SITE.email,
-  image: `${SITE.url}/images/hero.webp`,
-  areaServed: SITE.counties.map((c) => ({ "@type": "AdministrativeArea", name: `${c} County, CA` })),
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "AHA training courses",
-    itemListElement: COURSES.map((c) => ({
-      "@type": "Offer",
-      itemOffered: { "@type": "Course", name: c.name, url: `${SITE.url}/courses/${c.slug}` },
-    })),
-  },
-};
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -72,7 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <Reveal />
-        <JsonLd data={business} />
+        <JsonLd data={SCHEMA.site} />
       </body>
     </html>
   );

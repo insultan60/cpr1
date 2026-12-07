@@ -1,3 +1,4 @@
+import { SCHEMA } from "@/lib/schema";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -95,6 +96,7 @@ function Bullet({ children }: { children: ReactNode }) {
 export default function CoursesPage() {
   return (
     <>
+      <JsonLd data={SCHEMA.courses} />
       <JsonLd data={faqSchema(FAQS)} />
 
       <PageHero

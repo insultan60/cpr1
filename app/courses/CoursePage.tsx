@@ -1,3 +1,4 @@
+import { courseSchema } from "@/lib/schema";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -49,6 +50,8 @@ export default function CoursePage({ slug }: { slug: string }) {
   if (!c) notFound();
   const others = COURSES.filter((o) => o.slug !== c.slug);
   const seo = COURSE_SEO[c.slug];
+  const meta = courseMetadata(c.slug);
+  const schema = courseSchema(c.slug, String((meta.title as { absolute: string }).absolute), String(meta.description));
 
   const facts = [
     { icon: ClockIcon, label: "Length", value: c.duration },
@@ -59,16 +62,7 @@ export default function CoursePage({ slug }: { slug: string }) {
 
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Course",
-          name: c.name,
-          description: c.summary,
-          url: `${SITE.url}/courses/${c.slug}`,
-          provider: { "@type": "Organization", name: SITE.name, url: SITE.url },
-        }}
-      />
+      {schema && <JsonLd data={schema} />}
 
       {seo && <JsonLd data={faqSchema(seo.faqs)} />}
 
