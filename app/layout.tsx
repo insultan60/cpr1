@@ -37,6 +37,16 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${inter.variable} ${montserrat.variable} antialiased`}>
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NWQZ35SM"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body className="flex min-h-screen flex-col font-sans">
         <a
           href="#main"
