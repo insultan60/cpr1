@@ -43,6 +43,7 @@ export default function Footer() {
               ["Class Schedule", "/schedule"],
               ["About", "/about"],
               ["FAQ", "/faq"],
+              ["Blog", "/blog"],
               ["Contact", "/contact"],
               ["Cancellation & Rescheduling Policy", "/cancellation-policy"],
             ].map(([label, href]) => (
